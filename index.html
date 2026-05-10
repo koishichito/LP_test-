@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Matching Demo LP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700;900&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0E2A4E;
+    --navy-2:#153a68;
+    --navy-ink:#091a30;
+    --gold:#C6A15B;
+    --gold-2:#A58441;
+    --wine:#8B2A2A;
+    --wine-2:#6d1f1f;
+    --ivory:#F6F1E8;
+    --paper:#FBF8F1;
+    --ink:#1A1A1A;
+    --muted:#5a5852;
+    --line:#e3dccb;
+  }
+  *{box-sizing:border-box}
+  html,body{
+    margin:0;
+    padding:0;
+    background:#dcd6c7;
+    color:var(--ink);
+    font-family:"Noto Sans JP",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  body{min-height:100vh;overflow-x:hidden}
+
+  .stage{display:block}
+  .stage > section[data-page]{display:block}
+
+  .ph{
+    background:
+      repeating-linear-gradient(135deg, rgba(0,0,0,.05) 0 2px, transparent 2px 10px),
+      #d9d3c2;
+    color:#6b6455;
+    font-family:"Inter",monospace;
+    font-size:11px;
+    letter-spacing:.1em;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-transform:uppercase;
+    position:relative;
+    overflow:hidden;
+  }
+  .ph::after{
+    content:attr(data-label);
+    padding:6px 10px;
+    background:rgba(255,255,255,.7);
+    border:1px solid rgba(0,0,0,.1);
+    border-radius:2px;
+  }
+</style>
+</head>
+<body>
+
+<main class="stage" id="stage">
+  <section data-page="A" class="active" id="page-A"></section>
+</main>
+
+<script src="pages/option-a.js"></script>
+
+</body>
+</html>
